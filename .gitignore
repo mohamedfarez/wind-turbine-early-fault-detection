@@ -13,3 +13,7 @@ CARE_To_Compare/
 # large run artefacts
 results/**/predictions/
 *.pt
+
+# local experiment outputs (keep only curated results)
+results/synthetic/
+results/run/

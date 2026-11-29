@@ -1,0 +1,41 @@
+# Hyperparameters reported in Gück et al. (2024), Section 4.1 (tuned with Optuna).
+# Activation of the autoencoder is not given in the paper -> tanh (our assumption).
+
+criticality_threshold: 72      # 12 h of consecutive anomalous 10-min points
+earliness_start_of_descend: 0.5
+normal_status: [0, 2]
+
+training_filter:
+  wind_range: [4.0, 25.0]      # m/s, "wind in operating range while power ~ 0" is removed
+  power_eps: 0.01              # power is scaled by rated power
+
+autoencoder:
+  common:
+    batch_size: 64
+    max_epochs: 200
+    patience: 3
+    val_fraction: 0.25
+  A:
+    hidden: [44, 25, 4, 25, 44]
+    learning_rate: 0.0018
+    noise: 0.06
+    threshold: adaptive
+    threshold_hidden: 23
+    gamma: 0.344
+  B:
+    hidden: [40, 15, 40]
+    learning_rate: 0.003
+    noise: 0.0
+    threshold: adaptive
+    threshold_hidden: 36
+    gamma: 0.234
+  C:
+    hidden: [133, 83, 20, 83, 133]
+    learning_rate: 0.0056
+    noise: 0.0
+    threshold: fixed
+
+isolation_forest:
+  n_estimators: 100
+  contamination: 0.09
+  pca_variance: 0.99
