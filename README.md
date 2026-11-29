@@ -1,6 +1,6 @@
 # Wind Turbine Early Fault Detection
 
-[![tests](https://github.com/OWNER/wind-turbine-early-fault-detection/actions/workflows/tests.yml/badge.svg)](https://github.com/OWNER/wind-turbine-early-fault-detection/actions/workflows/tests.yml)
+[![tests](https://github.com/mohamedfarez/wind-turbine-early-fault-detection/actions/workflows/tests.yml/badge.svg)](https://github.com/mohamedfarez/wind-turbine-early-fault-detection/actions/workflows/tests.yml)
 
 This is a from-scratch reimplementation of
 
