@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# dataset (5.5 GB zip, ~20 GB unzipped) - never commit
+data/
+CARE_To_Compare/
+*.zip
+
+# large run artefacts
+results/**/predictions/
+*.pt
